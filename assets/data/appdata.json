@@ -1,0 +1,16 @@
+[
+  {
+    "name": "John",
+    "surname": "Doe",
+    "email": "john.doe@gmail.com",
+    "img": "https://randomuser.me/api/portraits/men/1.jpg",
+    "age": 25
+  },
+  {
+    "name": "Jane",
+    "surname": "Smith",
+    "email": "jane.smith@gmail.com",
+    "img": "https://randomuser.me/api/portraits/women/2.jpg",
+    "age": 30
+  }
+]

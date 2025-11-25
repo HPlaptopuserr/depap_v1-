@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "73025667356",
+    "project_id": "depap-22e80",
+    "storage_bucket": "depap-22e80.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:73025667356:android:18ce90ecb4798cf5bc7ad9",
+        "android_client_info": {
+          "package_name": "com.example.depap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB30bvQNnRP9QQayfhF7wl5CCH5qODAhYQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
